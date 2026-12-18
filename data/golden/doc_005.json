@@ -1,0 +1,73 @@
+{
+  "doc_id": "doc_005",
+  "source_file": "invoices/doc_005.pdf",
+  "format": "pdf",
+  "difficulty": "clean",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Keystone Truck Repair",
+    "invoice_number": "KT-18161",
+    "invoice_date": "2025-12-05",
+    "due_date": "2026-02-03",
+    "payment_terms": "Net 60",
+    "currency": "USD",
+    "subtotal": 6619.54,
+    "tax": 463.37,
+    "total": 7082.91,
+    "line_items": [
+      {
+        "description": "Forklift battery service",
+        "quantity": 8,
+        "unit_price": 237.02,
+        "amount": 1896.16
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 5,
+        "unit_price": 470.82,
+        "amount": 2354.1
+      },
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 8,
+        "unit_price": 91.34,
+        "amount": 730.72
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 8,
+        "unit_price": 15.16,
+        "amount": 121.28
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 4,
+        "unit_price": 18.08,
+        "amount": 72.32
+      },
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 9,
+        "unit_price": 2.2,
+        "amount": 19.8
+      },
+      {
+        "description": "Forklift battery service",
+        "quantity": 4,
+        "unit_price": 219.59,
+        "amount": 878.36
+      },
+      {
+        "description": "Forklift battery service",
+        "quantity": 4,
+        "unit_price": 136.7,
+        "amount": 546.8
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

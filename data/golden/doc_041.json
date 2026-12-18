@@ -1,0 +1,55 @@
+{
+  "doc_id": "doc_041",
+  "source_file": "invoices/doc_041.pdf",
+  "format": "pdf",
+  "difficulty": "clean",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Lakeshore Cold Storage",
+    "invoice_number": "LC-94994",
+    "invoice_date": "2025-09-03",
+    "due_date": "2025-10-18",
+    "payment_terms": "Net 45",
+    "currency": "USD",
+    "subtotal": 5494.68,
+    "tax": 453.31,
+    "total": 5947.99,
+    "line_items": [
+      {
+        "description": "Trailer inspection",
+        "quantity": 4,
+        "unit_price": 134.76,
+        "amount": 539.04
+      },
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 6,
+        "unit_price": 69.43,
+        "amount": 416.58
+      },
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 7,
+        "unit_price": 79.74,
+        "amount": 558.18
+      },
+      {
+        "description": "Forklift battery service",
+        "quantity": 7,
+        "unit_price": 335.39,
+        "amount": 2347.73
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 5,
+        "unit_price": 326.63,
+        "amount": 1633.15
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

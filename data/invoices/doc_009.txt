@@ -1,0 +1,31 @@
+From: billing@keystonetruckrepair.example
+To: ap@northwindfreight.example
+Date: Sat, 14 Feb 2026
+Subject: Invoice KT-22463 from Keystone Truck Repair
+
+Hi AP team,
+
+Please find our invoice details below.
+
+Keystone Truck Repair
+310 Mill Rd, Harrisburg, PA 17101
+
+Invoice No.: KT-22463
+Invoice Date: February 13, 2026
+Terms: Net 60
+Due Date: April 14, 2026
+Bill to: Northwind Freight
+
+Items:
+- Oil change, tractor: 9 x 212.65 = 1,913.85
+- Pallet wrap roll: 2 x 16.53 = 33.06
+- GPS fleet tracking, monthly: 9 x 38.58 = 347.22
+- Tire replacement, 22.5in: 7 x 404.83 = 2,833.81
+- Tire replacement, 22.5in: 7 x 381.18 = 2,668.26
+
+Subtotal: 7,796.20
+Tax: 545.73
+TOTAL DUE (USD): 8,341.93
+
+Please remit per the terms above. Thanks!
+Keystone Truck Repair

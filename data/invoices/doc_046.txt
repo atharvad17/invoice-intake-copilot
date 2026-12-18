@@ -1,0 +1,34 @@
+From: billing@redwoodwarehousingin.example
+To: ap@northwindfreight.example
+Date: Tue, 30 Dec 2025
+Subject: Invoice RW-83745 from Redwood Warehousing Inc.
+
+Hi AP team,
+
+Please find our invoice details below.
+
+Redwood Warehousing Inc.
+45 Pier Ave, Oakland, CA 94607
+
+Invoice No.: RW-83745
+Invoice Date: December 29, 2025
+Terms: Net 30
+Due Date: January 28, 2026
+Bill to: Northwind Freight
+
+Items:
+- Forklift battery service: 2 x 300.60 = 601.20
+- Cold storage (per pallet/week): 6 x 21.91 = 131.46
+- Wooden pallets (bundle of 10): 4 x 94.79 = 379.16
+- Trailer inspection: 1 x 83.20 = 83.20
+- Load securing straps: 9 x 23.81 = 214.29
+- Oil change, tractor: 10 x 252.07 = 2,520.70
+- Load securing straps: 5 x 15.41 = 77.05
+- Line-haul, per mile: 5 x 2.78 = 13.90
+
+Subtotal: 4,020.96
+Tax: 331.73
+TOTAL DUE (USD): 4,352.69
+
+Please remit per the terms above. Thanks!
+Redwood Warehousing Inc.

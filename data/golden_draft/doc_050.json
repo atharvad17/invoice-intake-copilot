@@ -1,0 +1,40 @@
+{
+  "doc_id": "doc_050",
+  "source_file": "invoices/doc_050.pdf",
+  "format": "pdf",
+  "difficulty": "edge_case",
+  "tags": [
+    "multi_currency"
+  ],
+  "expected": {
+    "vendor_name": "Transportes del Norte S.A.",
+    "invoice_number": "TN-41148",
+    "invoice_date": "2026-02-28",
+    "due_date": "2026-03-15",
+    "payment_terms": "Net 15",
+    "currency": "MXN",
+    "subtotal": 26455.46,
+    "tax": 1851.88,
+    "total": 28307.34,
+    "line_items": [
+      {
+        "description": "Trailer inspection",
+        "quantity": 10,
+        "unit_price": 1875.91,
+        "amount": 18759.1
+      },
+      {
+        "description": "Trailer inspection",
+        "quantity": 2,
+        "unit_price": 2517.2,
+        "amount": 5034.4
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 6,
+        "unit_price": 443.66,
+        "amount": 2661.96
+      }
+    ]
+  }
+}

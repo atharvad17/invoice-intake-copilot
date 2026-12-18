@@ -1,0 +1,50 @@
+{
+  "doc_id": "doc_009",
+  "source_file": "invoices/doc_009.txt",
+  "format": "email",
+  "difficulty": "clean",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Keystone Truck Repair",
+    "invoice_number": "KT-22463",
+    "invoice_date": "2026-02-13",
+    "due_date": "2026-04-14",
+    "payment_terms": "Net 60",
+    "currency": "USD",
+    "subtotal": 7796.2,
+    "tax": 545.73,
+    "total": 8341.93,
+    "line_items": [
+      {
+        "description": "Oil change, tractor",
+        "quantity": 9,
+        "unit_price": 212.65,
+        "amount": 1913.85
+      },
+      {
+        "description": "Pallet wrap roll",
+        "quantity": 2,
+        "unit_price": 16.53,
+        "amount": 33.06
+      },
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 9,
+        "unit_price": 38.58,
+        "amount": 347.22
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 7,
+        "unit_price": 404.83,
+        "amount": 2833.81
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 7,
+        "unit_price": 381.18,
+        "amount": 2668.26
+      }
+    ]
+  }
+}

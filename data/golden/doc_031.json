@@ -1,0 +1,61 @@
+{
+  "doc_id": "doc_031",
+  "source_file": "invoices/doc_031.pdf",
+  "format": "pdf",
+  "difficulty": "clean",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Ironbridge Tire Center",
+    "invoice_number": "IT-61497",
+    "invoice_date": "2025-07-20",
+    "due_date": "2025-08-19",
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "subtotal": 1518.61,
+    "tax": 125.29,
+    "total": 1643.9,
+    "line_items": [
+      {
+        "description": "Load securing straps",
+        "quantity": 8,
+        "unit_price": 10.71,
+        "amount": 85.68
+      },
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 4,
+        "unit_price": 22.05,
+        "amount": 88.2
+      },
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 5,
+        "unit_price": 2.81,
+        "amount": 14.05
+      },
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 2,
+        "unit_price": 2.16,
+        "amount": 4.32
+      },
+      {
+        "description": "Forklift battery service",
+        "quantity": 8,
+        "unit_price": 156.52,
+        "amount": 1252.16
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 7,
+        "unit_price": 10.6,
+        "amount": 74.2
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

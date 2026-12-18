@@ -1,0 +1,32 @@
+From: billing@lakeshorecoldstorage.example
+To: ap@northwindfreight.example
+Date: Sat, 15 Mar 2025
+Subject: Invoice LC-42087 from Lakeshore Cold Storage
+
+Hi AP team,
+
+Please find our invoice details below.
+
+Lakeshore Cold Storage
+500 Shoreline Dr, Chicago, IL 60607
+
+Invoice No.: LC-42087
+Invoice Date: March 15, 2025
+Terms: Net 30
+Due Date: April 14, 2025
+Bill to: Northwind Freight
+
+Items:
+- Trailer inspection: 4 x 127.84 = 511.36
+- Diesel fuel (per gallon): 4 x 4.56 = 18.24
+- Pallet wrap roll: 4 x 16.66 = 66.64
+- Dock handling fee: 5 x 57.67 = 288.35
+- Line-haul, per mile: 3 x 2.58 = 7.74
+- Tire replacement, 22.5in: 5 x 457.38 = 2,286.90
+
+Subtotal: 3,179.23
+Tax: 262.29
+TOTAL DUE (USD): 3,441.52
+
+Please remit per the terms above. Thanks!
+Lakeshore Cold Storage

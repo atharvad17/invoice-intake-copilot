@@ -1,0 +1,31 @@
+From: billing@summitfuelsupplyco.example
+To: ap@northwindfreight.example
+Date: Sun, 03 May 2026
+Subject: Invoice SF-82800 from Summit Fuel Supply Co.
+
+Hi AP team,
+
+Please find our invoice details below.
+
+Summit Fuel Supply Co.
+88 Refinery Rd, Houston, TX 77002
+
+Invoice No.: SF-82800
+Invoice Date: 05/02/2026
+Terms: Net 30
+Due Date: 06/01/2026
+Bill to: Northwind Freight
+
+Items:
+- Wooden pallets (bundle of 10): 1 x 60.04 = 60.04
+- Wooden pallets (bundle of 10): 6 x 65.48 = 392.88
+- Cold storage (per pallet/week): 1 x 17.53 = 17.53
+- Load securing straps: 10 x 14.91 = 149.10
+- Line-haul, per mile: 7 x 2.63 = 18.41
+- Dock handling fee: 9 x 45.56 = 410.04
+
+Subtotal: 1,048.00
+TOTAL DUE (USD): 1,048.00
+
+Please remit per the terms above. Thanks!
+Summit Fuel Supply Co.

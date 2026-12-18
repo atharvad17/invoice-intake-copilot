@@ -1,0 +1,68 @@
+{
+  "doc_id": "doc_047",
+  "source_file": "invoices/doc_047.pdf",
+  "format": "pdf",
+  "difficulty": "clean",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Apex Pallet & Packaging",
+    "invoice_number": "AP-82088",
+    "invoice_date": "2025-11-12",
+    "due_date": "2025-12-27",
+    "payment_terms": "Net 45",
+    "currency": "USD",
+    "subtotal": 10710.1,
+    "tax": 0.0,
+    "total": 10710.1,
+    "line_items": [
+      {
+        "description": "Oil change, tractor",
+        "quantity": 3,
+        "unit_price": 246.04,
+        "amount": 738.12
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 5,
+        "unit_price": 515.64,
+        "amount": 2578.2
+      },
+      {
+        "description": "Diesel fuel (per gallon)",
+        "quantity": 2,
+        "unit_price": 3.44,
+        "amount": 6.88
+      },
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 2,
+        "unit_price": 38.96,
+        "amount": 77.92
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 10,
+        "unit_price": 519.79,
+        "amount": 5197.9
+      },
+      {
+        "description": "Dock handling fee",
+        "quantity": 1,
+        "unit_price": 51.69,
+        "amount": 51.69
+      },
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 4,
+        "unit_price": 60.56,
+        "amount": 242.24
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 5,
+        "unit_price": 363.43,
+        "amount": 1817.15
+      }
+    ]
+  }
+}

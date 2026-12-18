@@ -1,0 +1,33 @@
+From: billing@bluelinecarriersllc.example
+To: ap@northwindfreight.example
+Date: Fri, 06 Jun 2025
+Subject: Invoice BL-50620 from BlueLine Carriers LLC
+
+Hi AP team,
+
+Please find our invoice details below.
+
+BlueLine Carriers LLC
+1200 Depot St, Memphis, TN 38103
+
+Invoice No.: BL-50620
+Invoice Date: 06/06/2025
+Terms: Net 45
+Due Date: 07/21/2025
+Bill to: Northwind Freight
+
+Items:
+- Trailer inspection: 7 x 102.41 = 716.87
+- GPS fleet tracking, monthly: 3 x 39.54 = 118.62
+- Pallet wrap roll: 1 x 13.87 = 13.87
+- Diesel fuel (per gallon): 5 x 3.72 = 18.60
+- Diesel fuel (per gallon): 7 x 4.16 = 29.12
+- GPS fleet tracking, monthly: 9 x 39.64 = 356.76
+- Dock handling fee: 7 x 39.12 = 273.84
+
+Subtotal: 1,527.68
+Tax: 126.03
+TOTAL DUE (USD): 1,653.71
+
+Please remit per the terms above. Thanks!
+BlueLine Carriers LLC

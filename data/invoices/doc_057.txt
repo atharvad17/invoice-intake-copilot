@@ -1,0 +1,32 @@
+From: billing@keystonetruckrepair.example
+To: ap@northwindfreight.example
+Date: Sat, 16 May 2026
+Subject: Invoice from Keystone Truck Repair
+
+Hi AP team,
+
+Please find our invoice details below.
+
+Keystone Truck Repair
+310 Mill Rd, Harrisburg, PA 17101
+
+Invoice Date: May 14, 2026
+Terms: Net 15
+Due Date: May 29, 2026
+Bill to: Northwind Freight
+
+Items:
+- Tire replacement, 22.5in: 10 x 361.18 = 3,611.80
+- Forklift battery service: 8 x 219.79 = 1,758.32
+- Line-haul, per mile: 4 x 3.16 = 12.64
+- Trailer inspection: 7 x 133.82 = 936.74
+- Dock handling fee: 10 x 74.37 = 743.70
+- Wooden pallets (bundle of 10): 4 x 68.65 = 274.60
+- GPS fleet tracking, monthly: 2 x 39.01 = 78.02
+
+Subtotal: 7,415.82
+Tax: 611.81
+TOTAL DUE (USD): 8,027.63
+
+Please remit per the terms above. Thanks!
+Keystone Truck Repair

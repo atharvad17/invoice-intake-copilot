@@ -1,0 +1,68 @@
+{
+  "doc_id": "doc_051",
+  "source_file": "invoices/doc_051.pdf",
+  "format": "pdf",
+  "difficulty": "clean",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Redwood Warehousing Inc.",
+    "invoice_number": "RW-14791",
+    "invoice_date": "2025-05-16",
+    "due_date": "2025-06-15",
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "subtotal": 4440.34,
+    "tax": 366.33,
+    "total": 4806.67,
+    "line_items": [
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 4,
+        "unit_price": 21.88,
+        "amount": 87.52
+      },
+      {
+        "description": "Forklift battery service",
+        "quantity": 2,
+        "unit_price": 217.3,
+        "amount": 434.6
+      },
+      {
+        "description": "Diesel fuel (per gallon)",
+        "quantity": 4,
+        "unit_price": 4.77,
+        "amount": 19.08
+      },
+      {
+        "description": "Oil change, tractor",
+        "quantity": 9,
+        "unit_price": 142.99,
+        "amount": 1286.91
+      },
+      {
+        "description": "Oil change, tractor",
+        "quantity": 9,
+        "unit_price": 158.49,
+        "amount": 1426.41
+      },
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 8,
+        "unit_price": 3.05,
+        "amount": 24.4
+      },
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 5,
+        "unit_price": 98.78,
+        "amount": 493.9
+      },
+      {
+        "description": "Forklift battery service",
+        "quantity": 2,
+        "unit_price": 333.76,
+        "amount": 667.52
+      }
+    ]
+  }
+}

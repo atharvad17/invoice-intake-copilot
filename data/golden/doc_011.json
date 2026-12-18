@@ -1,0 +1,31 @@
+{
+  "doc_id": "doc_011",
+  "source_file": "invoices/doc_011.pdf",
+  "format": "pdf",
+  "difficulty": "clean",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Lakeshore Cold Storage",
+    "invoice_number": "LC-96079",
+    "invoice_date": "2026-06-04",
+    "due_date": "2026-07-04",
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "subtotal": 186.9,
+    "tax": 0.0,
+    "total": 186.9,
+    "line_items": [
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 10,
+        "unit_price": 18.69,
+        "amount": 186.9
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

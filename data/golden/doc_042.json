@@ -1,0 +1,57 @@
+{
+  "doc_id": "doc_042",
+  "source_file": "invoices/doc_042.jpg",
+  "format": "scan",
+  "difficulty": "edge_case",
+  "tags": [
+    "handwritten_note"
+  ],
+  "expected": {
+    "vendor_name": "Ironbridge Tire Center",
+    "invoice_number": "IT-46977",
+    "invoice_date": "2025-01-23",
+    "due_date": "2025-02-22",
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "subtotal": 1402.33,
+    "tax": 115.69,
+    "total": 1518.02,
+    "line_items": [
+      {
+        "description": "Dock handling fee",
+        "quantity": 4,
+        "unit_price": 77.67,
+        "amount": 310.68
+      },
+      {
+        "description": "Forklift battery service",
+        "quantity": 3,
+        "unit_price": 195.29,
+        "amount": 585.87
+      },
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 8,
+        "unit_price": 36.21,
+        "amount": 289.68
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 10,
+        "unit_price": 21.38,
+        "amount": 213.8
+      },
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 1,
+        "unit_price": 2.3,
+        "amount": 2.3
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

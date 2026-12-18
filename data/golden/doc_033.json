@@ -1,0 +1,61 @@
+{
+  "doc_id": "doc_033",
+  "source_file": "invoices/doc_033.txt",
+  "format": "email",
+  "difficulty": "clean",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Lakeshore Cold Storage",
+    "invoice_number": "LC-28350",
+    "invoice_date": "2025-06-29",
+    "due_date": "2025-07-14",
+    "payment_terms": "Net 15",
+    "currency": "USD",
+    "subtotal": 2186.67,
+    "tax": 0.0,
+    "total": 2186.67,
+    "line_items": [
+      {
+        "description": "Dock handling fee",
+        "quantity": 3,
+        "unit_price": 35.24,
+        "amount": 105.72
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 4,
+        "unit_price": 459.56,
+        "amount": 1838.24
+      },
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 7,
+        "unit_price": 28.36,
+        "amount": 198.52
+      },
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 3,
+        "unit_price": 2.98,
+        "amount": 8.94
+      },
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 8,
+        "unit_price": 2.7,
+        "amount": 21.6
+      },
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 5,
+        "unit_price": 2.73,
+        "amount": 13.65
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "doc_id": "doc_036",
+  "source_file": "invoices/doc_036.pdf",
+  "format": "pdf",
+  "difficulty": "clean",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Keystone Truck Repair",
+    "invoice_number": "KT-66651",
+    "invoice_date": "2025-10-04",
+    "due_date": "2025-11-03",
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "subtotal": 1215.47,
+    "tax": 100.28,
+    "total": 1315.75,
+    "line_items": [
+      {
+        "description": "Dock handling fee",
+        "quantity": 6,
+        "unit_price": 53.25,
+        "amount": 319.5
+      },
+      {
+        "description": "Dock handling fee",
+        "quantity": 5,
+        "unit_price": 57.54,
+        "amount": 287.7
+      },
+      {
+        "description": "Trailer inspection",
+        "quantity": 3,
+        "unit_price": 148.45,
+        "amount": 445.35
+      },
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 4,
+        "unit_price": 40.73,
+        "amount": 162.92
+      }
+    ]
+  }
+}

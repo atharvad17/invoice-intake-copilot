@@ -1,0 +1,27 @@
+From: billing@bluelinecarriersllc.example
+To: ap@northwindfreight.example
+Date: Sun, 21 Jun 2026
+Subject: Invoice BL-47586 from BlueLine Carriers LLC
+
+Hi AP team,
+
+Please find our invoice details below.
+
+BlueLine Carriers LLC
+1200 Depot St, Memphis, TN 38103
+
+Invoice No.: BL-47586
+Invoice Date: 2026-06-20
+Terms: Net 30
+Due Date: 2026-07-20
+Bill to: Northwind Freight
+
+Items:
+- Oil change, tractor: 5 x 183.89 = 919.45
+- Cold storage (per pallet/week): 3 x 18.55 = 55.65
+
+Subtotal: 975.10
+TOTAL DUE (USD): 975.10
+
+Please remit per the terms above. Thanks!
+BlueLine Carriers LLC

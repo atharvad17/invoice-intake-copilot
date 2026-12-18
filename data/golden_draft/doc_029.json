@@ -1,0 +1,44 @@
+{
+  "doc_id": "doc_029",
+  "source_file": "invoices/doc_029.jpg",
+  "format": "scan",
+  "difficulty": "scanned",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Lakeshore Cold Storage",
+    "invoice_number": "LC-44761",
+    "invoice_date": "2025-12-10",
+    "due_date": "2026-02-08",
+    "payment_terms": "Net 60",
+    "currency": "USD",
+    "subtotal": 837.79,
+    "tax": 0.0,
+    "total": 837.79,
+    "line_items": [
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 10,
+        "unit_price": 24.39,
+        "amount": 243.9
+      },
+      {
+        "description": "Oil change, tractor",
+        "quantity": 3,
+        "unit_price": 179.74,
+        "amount": 539.22
+      },
+      {
+        "description": "Pallet wrap roll",
+        "quantity": 4,
+        "unit_price": 11.47,
+        "amount": 45.88
+      },
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 3,
+        "unit_price": 2.93,
+        "amount": 8.79
+      }
+    ]
+  }
+}

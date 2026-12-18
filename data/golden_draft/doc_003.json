@@ -1,0 +1,232 @@
+{
+  "doc_id": "doc_003",
+  "source_file": "invoices/doc_003.pdf",
+  "format": "pdf",
+  "difficulty": "edge_case",
+  "tags": [
+    "multi_page"
+  ],
+  "expected": {
+    "vendor_name": "Keystone Truck Repair",
+    "invoice_number": "KT-83060",
+    "invoice_date": "2025-06-30",
+    "due_date": "2025-08-29",
+    "payment_terms": "Net 60",
+    "currency": "USD",
+    "subtotal": 22159.14,
+    "tax": 0.0,
+    "total": 22159.14,
+    "line_items": [
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 2,
+        "unit_price": 28.5,
+        "amount": 57.0
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 6,
+        "unit_price": 23.62,
+        "amount": 141.72
+      },
+      {
+        "description": "Dock handling fee",
+        "quantity": 9,
+        "unit_price": 51.56,
+        "amount": 464.04
+      },
+      {
+        "description": "Diesel fuel (per gallon)",
+        "quantity": 2,
+        "unit_price": 4.72,
+        "amount": 9.44
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 3,
+        "unit_price": 22.71,
+        "amount": 68.13
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 1,
+        "unit_price": 15.63,
+        "amount": 15.63
+      },
+      {
+        "description": "Dock handling fee",
+        "quantity": 6,
+        "unit_price": 71.43,
+        "amount": 428.58
+      },
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 7,
+        "unit_price": 2.89,
+        "amount": 20.23
+      },
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 2,
+        "unit_price": 79.26,
+        "amount": 158.52
+      },
+      {
+        "description": "Trailer inspection",
+        "quantity": 4,
+        "unit_price": 94.1,
+        "amount": 376.4
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 7,
+        "unit_price": 9.03,
+        "amount": 63.21
+      },
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 4,
+        "unit_price": 78.21,
+        "amount": 312.84
+      },
+      {
+        "description": "Pallet wrap roll",
+        "quantity": 6,
+        "unit_price": 14.23,
+        "amount": 85.38
+      },
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 2,
+        "unit_price": 38.55,
+        "amount": 77.1
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 9,
+        "unit_price": 18.64,
+        "amount": 167.76
+      },
+      {
+        "description": "Dock handling fee",
+        "quantity": 6,
+        "unit_price": 55.12,
+        "amount": 330.72
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 9,
+        "unit_price": 15.91,
+        "amount": 143.19
+      },
+      {
+        "description": "Dock handling fee",
+        "quantity": 7,
+        "unit_price": 68.87,
+        "amount": 482.09
+      },
+      {
+        "description": "Forklift battery service",
+        "quantity": 10,
+        "unit_price": 267.97,
+        "amount": 2679.7
+      },
+      {
+        "description": "Dock handling fee",
+        "quantity": 9,
+        "unit_price": 76.69,
+        "amount": 690.21
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 5,
+        "unit_price": 17.15,
+        "amount": 85.75
+      },
+      {
+        "description": "Trailer inspection",
+        "quantity": 10,
+        "unit_price": 124.1,
+        "amount": 1241.0
+      },
+      {
+        "description": "Oil change, tractor",
+        "quantity": 8,
+        "unit_price": 193.06,
+        "amount": 1544.48
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 9,
+        "unit_price": 409.37,
+        "amount": 3684.33
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 3,
+        "unit_price": 18.88,
+        "amount": 56.64
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 9,
+        "unit_price": 23.96,
+        "amount": 215.64
+      },
+      {
+        "description": "Trailer inspection",
+        "quantity": 6,
+        "unit_price": 82.0,
+        "amount": 492.0
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 5,
+        "unit_price": 357.17,
+        "amount": 1785.85
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 3,
+        "unit_price": 315.13,
+        "amount": 945.39
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 8,
+        "unit_price": 438.37,
+        "amount": 3506.96
+      },
+      {
+        "description": "Pallet wrap roll",
+        "quantity": 8,
+        "unit_price": 12.14,
+        "amount": 97.12
+      },
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 10,
+        "unit_price": 26.47,
+        "amount": 264.7
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 7,
+        "unit_price": 16.42,
+        "amount": 114.94
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 3,
+        "unit_price": 447.77,
+        "amount": 1343.31
+      },
+      {
+        "description": "Diesel fuel (per gallon)",
+        "quantity": 2,
+        "unit_price": 4.57,
+        "amount": 9.14
+      }
+    ]
+  }
+}

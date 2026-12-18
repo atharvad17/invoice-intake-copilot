@@ -1,0 +1,61 @@
+{
+  "doc_id": "doc_056",
+  "source_file": "invoices/doc_056.pdf",
+  "format": "pdf",
+  "difficulty": "clean",
+  "tags": [],
+  "expected": {
+    "vendor_name": "BlueLine Carriers LLC",
+    "invoice_number": "BL-70420",
+    "invoice_date": "2025-03-14",
+    "due_date": "2025-04-28",
+    "payment_terms": "Net 45",
+    "currency": "USD",
+    "subtotal": 3513.84,
+    "tax": 289.89,
+    "total": 3803.73,
+    "line_items": [
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 8,
+        "unit_price": 2.73,
+        "amount": 21.84
+      },
+      {
+        "description": "Pallet wrap roll",
+        "quantity": 8,
+        "unit_price": 9.13,
+        "amount": 73.04
+      },
+      {
+        "description": "Oil change, tractor",
+        "quantity": 8,
+        "unit_price": 241.49,
+        "amount": 1931.92
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 6,
+        "unit_price": 23.07,
+        "amount": 138.42
+      },
+      {
+        "description": "Forklift battery service",
+        "quantity": 9,
+        "unit_price": 146.76,
+        "amount": 1320.84
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 2,
+        "unit_price": 13.89,
+        "amount": 27.78
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

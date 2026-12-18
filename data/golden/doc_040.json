@@ -1,0 +1,33 @@
+{
+  "doc_id": "doc_040",
+  "source_file": "invoices/doc_040.pdf",
+  "format": "pdf",
+  "difficulty": "edge_case",
+  "tags": [
+    "missing_invoice_number"
+  ],
+  "expected": {
+    "vendor_name": "Apex Pallet & Packaging",
+    "invoice_number": null,
+    "invoice_date": "2025-11-03",
+    "due_date": "2025-11-18",
+    "payment_terms": "Net 15",
+    "currency": "USD",
+    "subtotal": 185.6,
+    "tax": 12.99,
+    "total": 198.59,
+    "line_items": [
+      {
+        "description": "Load securing straps",
+        "quantity": 8,
+        "unit_price": 23.2,
+        "amount": 185.6
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

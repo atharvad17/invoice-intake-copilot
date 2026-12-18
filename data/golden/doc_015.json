@@ -1,0 +1,61 @@
+{
+  "doc_id": "doc_015",
+  "source_file": "invoices/doc_015.jpg",
+  "format": "scan",
+  "difficulty": "scanned",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Apex Pallet & Packaging",
+    "invoice_number": "AP-18855",
+    "invoice_date": "2025-09-17",
+    "due_date": "2025-10-02",
+    "payment_terms": "Net 15",
+    "currency": "USD",
+    "subtotal": 5708.9,
+    "tax": 399.62,
+    "total": 6108.52,
+    "line_items": [
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 10,
+        "unit_price": 397.48,
+        "amount": 3974.8
+      },
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 2,
+        "unit_price": 34.04,
+        "amount": 68.08
+      },
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 2,
+        "unit_price": 3.34,
+        "amount": 6.68
+      },
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 9,
+        "unit_price": 99.32,
+        "amount": 893.88
+      },
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 9,
+        "unit_price": 61.02,
+        "amount": 549.18
+      },
+      {
+        "description": "Oil change, tractor",
+        "quantity": 1,
+        "unit_price": 216.28,
+        "amount": 216.28
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

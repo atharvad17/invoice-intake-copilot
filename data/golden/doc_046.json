@@ -1,0 +1,73 @@
+{
+  "doc_id": "doc_046",
+  "source_file": "invoices/doc_046.txt",
+  "format": "email",
+  "difficulty": "clean",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Redwood Warehousing Inc.",
+    "invoice_number": "RW-83745",
+    "invoice_date": "2025-12-29",
+    "due_date": "2026-01-28",
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "subtotal": 4020.96,
+    "tax": 331.73,
+    "total": 4352.69,
+    "line_items": [
+      {
+        "description": "Forklift battery service",
+        "quantity": 2,
+        "unit_price": 300.6,
+        "amount": 601.2
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 6,
+        "unit_price": 21.91,
+        "amount": 131.46
+      },
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 4,
+        "unit_price": 94.79,
+        "amount": 379.16
+      },
+      {
+        "description": "Trailer inspection",
+        "quantity": 1,
+        "unit_price": 83.2,
+        "amount": 83.2
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 9,
+        "unit_price": 23.81,
+        "amount": 214.29
+      },
+      {
+        "description": "Oil change, tractor",
+        "quantity": 10,
+        "unit_price": 252.07,
+        "amount": 2520.7
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 5,
+        "unit_price": 15.41,
+        "amount": 77.05
+      },
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 5,
+        "unit_price": 2.78,
+        "amount": 13.9
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "doc_id": "doc_013",
+  "source_file": "invoices/doc_013.jpg",
+  "format": "scan",
+  "difficulty": "scanned",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Ironbridge Tire Center",
+    "invoice_number": "IT-52517",
+    "invoice_date": "2025-06-11",
+    "due_date": "2025-07-26",
+    "payment_terms": "Net 45",
+    "currency": "USD",
+    "subtotal": 5764.15,
+    "tax": 403.49,
+    "total": 6167.64,
+    "line_items": [
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 6,
+        "unit_price": 2.11,
+        "amount": 12.66
+      },
+      {
+        "description": "Forklift battery service",
+        "quantity": 10,
+        "unit_price": 290.91,
+        "amount": 2909.1
+      },
+      {
+        "description": "Pallet wrap roll",
+        "quantity": 3,
+        "unit_price": 15.41,
+        "amount": 46.23
+      },
+      {
+        "description": "Diesel fuel (per gallon)",
+        "quantity": 2,
+        "unit_price": 4.52,
+        "amount": 9.04
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 7,
+        "unit_price": 398.16,
+        "amount": 2787.12
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

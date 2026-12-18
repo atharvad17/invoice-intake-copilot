@@ -1,0 +1,46 @@
+{
+  "doc_id": "doc_008",
+  "source_file": "invoices/doc_008.jpg",
+  "format": "scan",
+  "difficulty": "edge_case",
+  "tags": [
+    "handwritten_note"
+  ],
+  "expected": {
+    "vendor_name": "Keystone Truck Repair",
+    "invoice_number": "KT-49132",
+    "invoice_date": "2025-10-01",
+    "due_date": "2025-10-16",
+    "payment_terms": "Net 15",
+    "currency": "USD",
+    "subtotal": 6457.44,
+    "tax": 532.74,
+    "total": 6990.18,
+    "line_items": [
+      {
+        "description": "Oil change, tractor",
+        "quantity": 9,
+        "unit_price": 157.36,
+        "amount": 1416.24
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 10,
+        "unit_price": 416.73,
+        "amount": 4167.3
+      },
+      {
+        "description": "Forklift battery service",
+        "quantity": 2,
+        "unit_price": 191.82,
+        "amount": 383.64
+      },
+      {
+        "description": "Dock handling fee",
+        "quantity": 6,
+        "unit_price": 81.71,
+        "amount": 490.26
+      }
+    ]
+  }
+}

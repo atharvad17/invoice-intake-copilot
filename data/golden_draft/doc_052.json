@@ -1,0 +1,64 @@
+{
+  "doc_id": "doc_052",
+  "source_file": "invoices/doc_052.pdf",
+  "format": "pdf",
+  "difficulty": "edge_case",
+  "tags": [
+    "missing_due_date"
+  ],
+  "expected": {
+    "vendor_name": "Keystone Truck Repair",
+    "invoice_number": "KT-29571",
+    "invoice_date": "2026-03-28",
+    "due_date": null,
+    "payment_terms": "Net 15",
+    "currency": "USD",
+    "subtotal": 2357.67,
+    "tax": 165.04,
+    "total": 2522.71,
+    "line_items": [
+      {
+        "description": "Load securing straps",
+        "quantity": 9,
+        "unit_price": 10.74,
+        "amount": 96.66
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 1,
+        "unit_price": 24.31,
+        "amount": 24.31
+      },
+      {
+        "description": "Trailer inspection",
+        "quantity": 2,
+        "unit_price": 100.0,
+        "amount": 200.0
+      },
+      {
+        "description": "Diesel fuel (per gallon)",
+        "quantity": 2,
+        "unit_price": 4.18,
+        "amount": 8.36
+      },
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 5,
+        "unit_price": 22.52,
+        "amount": 112.6
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 4,
+        "unit_price": 18.81,
+        "amount": 75.24
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 5,
+        "unit_price": 368.1,
+        "amount": 1840.5
+      }
+    ]
+  }
+}

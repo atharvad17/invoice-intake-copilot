@@ -1,0 +1,69 @@
+{
+  "doc_id": "doc_016",
+  "source_file": "invoices/doc_016.pdf",
+  "format": "pdf",
+  "difficulty": "edge_case",
+  "tags": [
+    "multi_currency"
+  ],
+  "expected": {
+    "vendor_name": "Transportes del Norte S.A.",
+    "invoice_number": "TN-58281",
+    "invoice_date": "2025-11-03",
+    "due_date": "2026-01-02",
+    "payment_terms": "Net 60",
+    "currency": "MXN",
+    "subtotal": 84699.96,
+    "tax": 6987.75,
+    "total": 91687.71,
+    "line_items": [
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 1,
+        "unit_price": 1120.77,
+        "amount": 1120.77
+      },
+      {
+        "description": "Forklift battery service",
+        "quantity": 6,
+        "unit_price": 5922.56,
+        "amount": 35535.36
+      },
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 8,
+        "unit_price": 1214.05,
+        "amount": 9712.4
+      },
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 3,
+        "unit_price": 1375.17,
+        "amount": 4125.51
+      },
+      {
+        "description": "Trailer inspection",
+        "quantity": 6,
+        "unit_price": 1569.38,
+        "amount": 9416.28
+      },
+      {
+        "description": "Trailer inspection",
+        "quantity": 5,
+        "unit_price": 2151.53,
+        "amount": 10757.65
+      },
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 9,
+        "unit_price": 1559.11,
+        "amount": 14031.99
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}
