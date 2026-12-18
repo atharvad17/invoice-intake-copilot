@@ -1,0 +1,28 @@
+{
+  "doc_id": "doc_014",
+  "source_file": "invoices/doc_014.pdf",
+  "format": "pdf",
+  "difficulty": "edge_case",
+  "tags": [
+    "odd_date_format"
+  ],
+  "expected": {
+    "vendor_name": "Apex Pallet & Packaging",
+    "invoice_number": "AP-10205",
+    "invoice_date": "2025-05-28",
+    "due_date": "2025-07-12",
+    "payment_terms": "Net 45",
+    "currency": "USD",
+    "subtotal": 317.07,
+    "tax": 26.16,
+    "total": 343.23,
+    "line_items": [
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 9,
+        "unit_price": 35.23,
+        "amount": 317.07
+      }
+    ]
+  }
+}

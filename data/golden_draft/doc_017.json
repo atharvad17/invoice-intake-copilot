@@ -1,0 +1,32 @@
+{
+  "doc_id": "doc_017",
+  "source_file": "invoices/doc_017.pdf",
+  "format": "pdf",
+  "difficulty": "clean",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Redwood Warehousing Inc.",
+    "invoice_number": "RW-72973",
+    "invoice_date": "2025-08-22",
+    "due_date": "2025-09-06",
+    "payment_terms": "Net 15",
+    "currency": "USD",
+    "subtotal": 521.75,
+    "tax": 36.52,
+    "total": 558.27,
+    "line_items": [
+      {
+        "description": "Dock handling fee",
+        "quantity": 10,
+        "unit_price": 50.38,
+        "amount": 503.8
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 1,
+        "unit_price": 17.95,
+        "amount": 17.95
+      }
+    ]
+  }
+}

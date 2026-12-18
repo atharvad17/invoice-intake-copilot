@@ -1,0 +1,33 @@
+From: billing@lakeshorecoldstorage.example
+To: ap@northwindfreight.example
+Date: Mon, 04 May 2026
+Subject: Invoice LC-53864 from Lakeshore Cold Storage
+
+Hi AP team,
+
+Please find our invoice details below.
+
+Lakeshore Cold Storage
+500 Shoreline Dr, Chicago, IL 60607
+
+Invoice No.: LC-53864
+Invoice Date: 2026-05-03
+Terms: Net 15
+Due Date: 2026-05-18
+Bill to: Northwind Freight
+
+Items:
+- Tire replacement, 22.5in: 3 x 478.01 = 1,434.03
+- Load securing straps: 3 x 16.09 = 48.27
+- Diesel fuel (per gallon): 3 x 4.03 = 12.09
+- Forklift battery service: 9 x 258.84 = 2,329.56
+- Line-haul, per mile: 8 x 2.49 = 19.92
+- Wooden pallets (bundle of 10): 10 x 62.39 = 623.90
+- Pallet wrap roll: 3 x 8.60 = 25.80
+
+Subtotal: 4,493.57
+Tax: 314.55
+TOTAL DUE (USD): 4,808.12
+
+Please remit per the terms above. Thanks!
+Lakeshore Cold Storage

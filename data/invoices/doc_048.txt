@@ -1,0 +1,27 @@
+From: billing@redwoodwarehousingin.example
+To: ap@northwindfreight.example
+Date: Fri, 31 Jan 2025
+Subject: Invoice RW-53321 from Redwood Warehousing Inc.
+
+Hi AP team,
+
+Please find our invoice details below.
+
+Redwood Warehousing Inc.
+45 Pier Ave, Oakland, CA 94607
+
+Invoice No.: RW-53321
+Invoice Date: 01/30/2025
+Terms: Net 30
+Due Date: 03/01/2025
+Bill to: Northwind Freight
+
+Items:
+- Pallet wrap roll: 6 x 11.41 = 68.46
+
+Subtotal: 68.46
+Tax: 5.65
+TOTAL DUE (USD): 74.11
+
+Please remit per the terms above. Thanks!
+Redwood Warehousing Inc.

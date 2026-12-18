@@ -1,0 +1,31 @@
+From: billing@lakeshorecoldstorage.example
+To: ap@northwindfreight.example
+Date: Tue, 01 Jul 2025
+Subject: Invoice LC-28350 from Lakeshore Cold Storage
+
+Hi AP team,
+
+Please find our invoice details below.
+
+Lakeshore Cold Storage
+500 Shoreline Dr, Chicago, IL 60607
+
+Invoice No.: LC-28350
+Invoice Date: 2025-06-29
+Terms: Net 15
+Due Date: 2025-07-14
+Bill to: Northwind Freight
+
+Items:
+- Dock handling fee: 3 x 35.24 = 105.72
+- Tire replacement, 22.5in: 4 x 459.56 = 1,838.24
+- GPS fleet tracking, monthly: 7 x 28.36 = 198.52
+- Line-haul, per mile: 3 x 2.98 = 8.94
+- Line-haul, per mile: 8 x 2.70 = 21.60
+- Line-haul, per mile: 5 x 2.73 = 13.65
+
+Subtotal: 2,186.67
+TOTAL DUE (USD): 2,186.67
+
+Please remit per the terms above. Thanks!
+Lakeshore Cold Storage

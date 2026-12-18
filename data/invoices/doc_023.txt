@@ -1,0 +1,28 @@
+From: billing@summitfuelsupplyco.example
+To: ap@northwindfreight.example
+Date: Fri, 10 Apr 2026
+Subject: Invoice from Summit Fuel Supply Co.
+
+Hi AP team,
+
+Please find our invoice details below.
+
+Summit Fuel Supply Co.
+88 Refinery Rd, Houston, TX 77002
+
+Invoice Date: 04/09/2026
+Terms: Net 45
+Due Date: 05/24/2026
+Bill to: Northwind Freight
+
+Items:
+- Line-haul, per mile: 5 x 2.55 = 12.75
+- Tire replacement, 22.5in: 9 x 411.41 = 3,702.69
+- Oil change, tractor: 2 x 192.58 = 385.16
+
+Subtotal: 4,100.60
+Tax: 338.30
+TOTAL DUE (USD): 4,438.90
+
+Please remit per the terms above. Thanks!
+Summit Fuel Supply Co.

@@ -1,0 +1,32 @@
+{
+  "doc_id": "doc_039",
+  "source_file": "invoices/doc_039.txt",
+  "format": "email",
+  "difficulty": "clean",
+  "tags": [],
+  "expected": {
+    "vendor_name": "BlueLine Carriers LLC",
+    "invoice_number": "BL-47586",
+    "invoice_date": "2026-06-20",
+    "due_date": "2026-07-20",
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "subtotal": 975.1,
+    "tax": 0.0,
+    "total": 975.1,
+    "line_items": [
+      {
+        "description": "Oil change, tractor",
+        "quantity": 5,
+        "unit_price": 183.89,
+        "amount": 919.45
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 3,
+        "unit_price": 18.55,
+        "amount": 55.65
+      }
+    ]
+  }
+}

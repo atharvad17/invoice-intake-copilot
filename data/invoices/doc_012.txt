@@ -1,0 +1,30 @@
+From: billing@keystonetruckrepair.example
+To: ap@northwindfreight.example
+Date: Tue, 28 Jan 2025
+Subject: Invoice KT-33647 from Keystone Truck Repair
+
+Hi AP team,
+
+Please find our invoice details below.
+
+Keystone Truck Repair
+310 Mill Rd, Harrisburg, PA 17101
+
+Invoice No.: KT-33647
+Invoice Date: 01/27/2025
+Terms: Net 45
+Due Date: 03/13/2025
+Bill to: Northwind Freight
+
+Items:
+- Pallet wrap roll: 6 x 16.45 = 98.70
+- Line-haul, per mile: 2 x 3.09 = 6.18
+- Trailer inspection: 4 x 135.54 = 542.16
+- Wooden pallets (bundle of 10): 10 x 90.68 = 906.80
+
+Subtotal: 1,553.84
+Tax: 128.19
+TOTAL DUE (USD): 1,682.03
+
+Please remit per the terms above. Thanks!
+Keystone Truck Repair

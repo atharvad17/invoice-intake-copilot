@@ -1,0 +1,62 @@
+{
+  "doc_id": "doc_018",
+  "source_file": "invoices/doc_018.jpg",
+  "format": "scan",
+  "difficulty": "scanned",
+  "tags": [],
+  "expected": {
+    "vendor_name": "BlueLine Carriers LLC",
+    "invoice_number": "BL-32699",
+    "invoice_date": "2026-05-05",
+    "due_date": "2026-07-04",
+    "payment_terms": "Net 60",
+    "currency": "USD",
+    "subtotal": 3395.57,
+    "tax": 280.13,
+    "total": 3675.7,
+    "line_items": [
+      {
+        "description": "Forklift battery service",
+        "quantity": 4,
+        "unit_price": 128.21,
+        "amount": 512.84
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 2,
+        "unit_price": 11.86,
+        "amount": 23.72
+      },
+      {
+        "description": "Oil change, tractor",
+        "quantity": 6,
+        "unit_price": 190.25,
+        "amount": 1141.5
+      },
+      {
+        "description": "Dock handling fee",
+        "quantity": 4,
+        "unit_price": 55.52,
+        "amount": 222.08
+      },
+      {
+        "description": "Trailer inspection",
+        "quantity": 8,
+        "unit_price": 140.46,
+        "amount": 1123.68
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 1,
+        "unit_price": 19.59,
+        "amount": 19.59
+      },
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 4,
+        "unit_price": 88.04,
+        "amount": 352.16
+      }
+    ]
+  }
+}

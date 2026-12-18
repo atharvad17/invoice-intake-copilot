@@ -1,0 +1,44 @@
+{
+  "doc_id": "doc_026",
+  "source_file": "invoices/doc_026.jpg",
+  "format": "scan",
+  "difficulty": "scanned",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Apex Pallet & Packaging",
+    "invoice_number": "AP-96252",
+    "invoice_date": "2025-02-26",
+    "due_date": "2025-04-12",
+    "payment_terms": "Net 45",
+    "currency": "USD",
+    "subtotal": 2256.88,
+    "tax": 186.19,
+    "total": 2443.07,
+    "line_items": [
+      {
+        "description": "Forklift battery service",
+        "quantity": 9,
+        "unit_price": 204.96,
+        "amount": 1844.64
+      },
+      {
+        "description": "Trailer inspection",
+        "quantity": 2,
+        "unit_price": 98.26,
+        "amount": 196.52
+      },
+      {
+        "description": "Dock handling fee",
+        "quantity": 4,
+        "unit_price": 37.9,
+        "amount": 151.6
+      },
+      {
+        "description": "Pallet wrap roll",
+        "quantity": 7,
+        "unit_price": 9.16,
+        "amount": 64.12
+      }
+    ]
+  }
+}

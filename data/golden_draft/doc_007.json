@@ -1,0 +1,70 @@
+{
+  "doc_id": "doc_007",
+  "source_file": "invoices/doc_007.pdf",
+  "format": "pdf",
+  "difficulty": "edge_case",
+  "tags": [
+    "multi_currency"
+  ],
+  "expected": {
+    "vendor_name": "Transportes del Norte S.A.",
+    "invoice_number": "TN-73242",
+    "invoice_date": "2025-10-26",
+    "due_date": "2025-12-10",
+    "payment_terms": "Net 45",
+    "currency": "MXN",
+    "subtotal": 46890.41,
+    "tax": 3868.46,
+    "total": 50758.87,
+    "line_items": [
+      {
+        "description": "Diesel fuel (per gallon)",
+        "quantity": 4,
+        "unit_price": 68.41,
+        "amount": 273.64
+      },
+      {
+        "description": "Forklift battery service",
+        "quantity": 5,
+        "unit_price": 4210.38,
+        "amount": 21051.9
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 8,
+        "unit_price": 194.79,
+        "amount": 1558.32
+      },
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 10,
+        "unit_price": 726.92,
+        "amount": 7269.2
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 3,
+        "unit_price": 245.9,
+        "amount": 737.7
+      },
+      {
+        "description": "Diesel fuel (per gallon)",
+        "quantity": 9,
+        "unit_price": 72.22,
+        "amount": 649.98
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 2,
+        "unit_price": 7324.27,
+        "amount": 14648.54
+      },
+      {
+        "description": "Pallet wrap roll",
+        "quantity": 3,
+        "unit_price": 233.71,
+        "amount": 701.13
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "doc_id": "doc_023",
+  "source_file": "invoices/doc_023.txt",
+  "format": "email",
+  "difficulty": "edge_case",
+  "tags": [
+    "missing_invoice_number"
+  ],
+  "expected": {
+    "vendor_name": "Summit Fuel Supply Co.",
+    "invoice_number": null,
+    "invoice_date": "2026-04-09",
+    "due_date": "2026-05-24",
+    "payment_terms": "Net 45",
+    "currency": "USD",
+    "subtotal": 4100.6,
+    "tax": 338.3,
+    "total": 4438.9,
+    "line_items": [
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 5,
+        "unit_price": 2.55,
+        "amount": 12.75
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 9,
+        "unit_price": 411.41,
+        "amount": 3702.69
+      },
+      {
+        "description": "Oil change, tractor",
+        "quantity": 2,
+        "unit_price": 192.58,
+        "amount": 385.16
+      }
+    ]
+  }
+}

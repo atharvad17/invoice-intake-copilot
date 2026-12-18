@@ -1,0 +1,58 @@
+{
+  "doc_id": "doc_030",
+  "source_file": "invoices/doc_030.jpg",
+  "format": "scan",
+  "difficulty": "edge_case",
+  "tags": [
+    "handwritten_note"
+  ],
+  "expected": {
+    "vendor_name": "Ironbridge Tire Center",
+    "invoice_number": "IT-49347",
+    "invoice_date": "2026-05-03",
+    "due_date": "2026-06-17",
+    "payment_terms": "Net 45",
+    "currency": "USD",
+    "subtotal": 1113.65,
+    "tax": 91.88,
+    "total": 1205.53,
+    "line_items": [
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 3,
+        "unit_price": 38.59,
+        "amount": 115.77
+      },
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 8,
+        "unit_price": 44.94,
+        "amount": 359.52
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 7,
+        "unit_price": 20.07,
+        "amount": 140.49
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 1,
+        "unit_price": 17.75,
+        "amount": 17.75
+      },
+      {
+        "description": "Trailer inspection",
+        "quantity": 4,
+        "unit_price": 100.74,
+        "amount": 402.96
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 4,
+        "unit_price": 19.29,
+        "amount": 77.16
+      }
+    ]
+  }
+}
