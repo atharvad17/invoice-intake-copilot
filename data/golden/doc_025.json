@@ -1,0 +1,67 @@
+{
+  "doc_id": "doc_025",
+  "source_file": "invoices/doc_025.txt",
+  "format": "email",
+  "difficulty": "clean",
+  "tags": [],
+  "expected": {
+    "vendor_name": "BlueLine Carriers LLC",
+    "invoice_number": "BL-50620",
+    "invoice_date": "2025-06-06",
+    "due_date": "2025-07-21",
+    "payment_terms": "Net 45",
+    "currency": "USD",
+    "subtotal": 1527.68,
+    "tax": 126.03,
+    "total": 1653.71,
+    "line_items": [
+      {
+        "description": "Trailer inspection",
+        "quantity": 7,
+        "unit_price": 102.41,
+        "amount": 716.87
+      },
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 3,
+        "unit_price": 39.54,
+        "amount": 118.62
+      },
+      {
+        "description": "Pallet wrap roll",
+        "quantity": 1,
+        "unit_price": 13.87,
+        "amount": 13.87
+      },
+      {
+        "description": "Diesel fuel (per gallon)",
+        "quantity": 5,
+        "unit_price": 3.72,
+        "amount": 18.6
+      },
+      {
+        "description": "Diesel fuel (per gallon)",
+        "quantity": 7,
+        "unit_price": 4.16,
+        "amount": 29.12
+      },
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 9,
+        "unit_price": 39.64,
+        "amount": 356.76
+      },
+      {
+        "description": "Dock handling fee",
+        "quantity": 7,
+        "unit_price": 39.12,
+        "amount": 273.84
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

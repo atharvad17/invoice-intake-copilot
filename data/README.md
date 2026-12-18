@@ -38,3 +38,6 @@ Regenerate with:
 
 \- Amounts are numbers without currency symbols or thousands separators.
 
+## Exclusions
+
+The golden set has 59 documents, not 60. `doc_018` (a scanned invoice) was excluded because <field> could not be read by a human reviewer. Labels must be verifiable, so it was left out rather than guessed. Details are in `unreadable.txt`.

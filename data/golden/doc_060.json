@@ -1,0 +1,61 @@
+{
+  "doc_id": "doc_060",
+  "source_file": "invoices/doc_060.txt",
+  "format": "email",
+  "difficulty": "clean",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Summit Fuel Supply Co.",
+    "invoice_number": "SF-82800",
+    "invoice_date": "2026-05-02",
+    "due_date": "2026-06-01",
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "subtotal": 1048.0,
+    "tax": 0.0,
+    "total": 1048.0,
+    "line_items": [
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 1,
+        "unit_price": 60.04,
+        "amount": 60.04
+      },
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 6,
+        "unit_price": 65.48,
+        "amount": 392.88
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 1,
+        "unit_price": 17.53,
+        "amount": 17.53
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 10,
+        "unit_price": 14.91,
+        "amount": 149.1
+      },
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 7,
+        "unit_price": 2.63,
+        "amount": 18.41
+      },
+      {
+        "description": "Dock handling fee",
+        "quantity": 9,
+        "unit_price": 45.56,
+        "amount": 410.04
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

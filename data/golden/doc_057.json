@@ -1,0 +1,69 @@
+{
+  "doc_id": "doc_057",
+  "source_file": "invoices/doc_057.txt",
+  "format": "email",
+  "difficulty": "edge_case",
+  "tags": [
+    "missing_invoice_number"
+  ],
+  "expected": {
+    "vendor_name": "Keystone Truck Repair",
+    "invoice_number": null,
+    "invoice_date": "2026-05-14",
+    "due_date": "2026-05-29",
+    "payment_terms": "Net 15",
+    "currency": "USD",
+    "subtotal": 7415.82,
+    "tax": 611.81,
+    "total": 8027.63,
+    "line_items": [
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 10,
+        "unit_price": 361.18,
+        "amount": 3611.8
+      },
+      {
+        "description": "Forklift battery service",
+        "quantity": 8,
+        "unit_price": 219.79,
+        "amount": 1758.32
+      },
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 4,
+        "unit_price": 3.16,
+        "amount": 12.64
+      },
+      {
+        "description": "Trailer inspection",
+        "quantity": 7,
+        "unit_price": 133.82,
+        "amount": 936.74
+      },
+      {
+        "description": "Dock handling fee",
+        "quantity": 10,
+        "unit_price": 74.37,
+        "amount": 743.7
+      },
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 4,
+        "unit_price": 68.65,
+        "amount": 274.6
+      },
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 2,
+        "unit_price": 39.01,
+        "amount": 78.02
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

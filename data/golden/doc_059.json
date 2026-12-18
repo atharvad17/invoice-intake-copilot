@@ -1,0 +1,55 @@
+{
+  "doc_id": "doc_059",
+  "source_file": "invoices/doc_059.pdf",
+  "format": "pdf",
+  "difficulty": "clean",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Keystone Truck Repair",
+    "invoice_number": "KT-48559",
+    "invoice_date": "2025-01-09",
+    "due_date": "2025-03-10",
+    "payment_terms": "Net 60",
+    "currency": "USD",
+    "subtotal": 3188.39,
+    "tax": 263.04,
+    "total": 3451.43,
+    "line_items": [
+      {
+        "description": "Dock handling fee",
+        "quantity": 10,
+        "unit_price": 63.9,
+        "amount": 639.0
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 4,
+        "unit_price": 453.12,
+        "amount": 1812.48
+      },
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 5,
+        "unit_price": 2.84,
+        "amount": 14.2
+      },
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 5,
+        "unit_price": 43.13,
+        "amount": 215.65
+      },
+      {
+        "description": "Dock handling fee",
+        "quantity": 6,
+        "unit_price": 84.51,
+        "amount": 507.06
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

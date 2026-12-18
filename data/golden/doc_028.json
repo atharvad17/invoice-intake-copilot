@@ -1,0 +1,69 @@
+{
+  "doc_id": "doc_028",
+  "source_file": "invoices/doc_028.pdf",
+  "format": "pdf",
+  "difficulty": "edge_case",
+  "tags": [
+    "missing_due_date"
+  ],
+  "expected": {
+    "vendor_name": "Ironbridge Tire Center",
+    "invoice_number": "IT-51709",
+    "invoice_date": "2025-02-03",
+    "due_date": null,
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "subtotal": 4908.44,
+    "tax": 404.95,
+    "total": 5313.39,
+    "line_items": [
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 8,
+        "unit_price": 36.93,
+        "amount": 295.44
+      },
+      {
+        "description": "Forklift battery service",
+        "quantity": 9,
+        "unit_price": 300.33,
+        "amount": 2702.97
+      },
+      {
+        "description": "Trailer inspection",
+        "quantity": 6,
+        "unit_price": 91.74,
+        "amount": 550.44
+      },
+      {
+        "description": "Trailer inspection",
+        "quantity": 3,
+        "unit_price": 103.38,
+        "amount": 310.14
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 5,
+        "unit_price": 10.91,
+        "amount": 54.55
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 1,
+        "unit_price": 23.23,
+        "amount": 23.23
+      },
+      {
+        "description": "Trailer inspection",
+        "quantity": 7,
+        "unit_price": 138.81,
+        "amount": 971.67
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

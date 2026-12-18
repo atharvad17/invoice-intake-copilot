@@ -1,0 +1,75 @@
+{
+  "doc_id": "doc_049",
+  "source_file": "invoices/doc_049.pdf",
+  "format": "pdf",
+  "difficulty": "edge_case",
+  "tags": [
+    "odd_date_format"
+  ],
+  "expected": {
+    "vendor_name": "Ironbridge Tire Center",
+    "invoice_number": "IT-92118",
+    "invoice_date": "2025-02-01",
+    "due_date": "2025-03-18",
+    "payment_terms": "Net 45",
+    "currency": "USD",
+    "subtotal": 6258.86,
+    "tax": 438.12,
+    "total": 6696.98,
+    "line_items": [
+      {
+        "description": "Oil change, tractor",
+        "quantity": 1,
+        "unit_price": 217.48,
+        "amount": 217.48
+      },
+      {
+        "description": "Oil change, tractor",
+        "quantity": 3,
+        "unit_price": 215.26,
+        "amount": 645.78
+      },
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 6,
+        "unit_price": 83.12,
+        "amount": 498.72
+      },
+      {
+        "description": "Dock handling fee",
+        "quantity": 1,
+        "unit_price": 76.76,
+        "amount": 76.76
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 10,
+        "unit_price": 24.87,
+        "amount": 248.7
+      },
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 9,
+        "unit_price": 2.8,
+        "amount": 25.2
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 10,
+        "unit_price": 453.95,
+        "amount": 4539.5
+      },
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 2,
+        "unit_price": 3.36,
+        "amount": 6.72
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

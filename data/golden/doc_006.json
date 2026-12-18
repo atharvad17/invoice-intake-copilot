@@ -1,0 +1,67 @@
+{
+  "doc_id": "doc_006",
+  "source_file": "invoices/doc_006.jpg",
+  "format": "scan",
+  "difficulty": "scanned",
+  "tags": [],
+  "expected": {
+    "vendor_name": "BlueLine Carriers LLC",
+    "invoice_number": "BL-26728",
+    "invoice_date": "2026-02-19",
+    "due_date": "2026-03-21",
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "subtotal": 4648.41,
+    "tax": 325.39,
+    "total": 4973.8,
+    "line_items": [
+      {
+        "description": "Dock handling fee",
+        "quantity": 10,
+        "unit_price": 82.3,
+        "amount": 823.0
+      },
+      {
+        "description": "Diesel fuel (per gallon)",
+        "quantity": 10,
+        "unit_price": 3.97,
+        "amount": 39.7
+      },
+      {
+        "description": "Diesel fuel (per gallon)",
+        "quantity": 6,
+        "unit_price": 3.85,
+        "amount": 23.1
+      },
+      {
+        "description": "Dock handling fee",
+        "quantity": 7,
+        "unit_price": 61.91,
+        "amount": 433.37
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 9,
+        "unit_price": 21.0,
+        "amount": 189.0
+      },
+      {
+        "description": "Tire replacement, 22.5in",
+        "quantity": 8,
+        "unit_price": 356.08,
+        "amount": 2848.64
+      },
+      {
+        "description": "Dock handling fee",
+        "quantity": 8,
+        "unit_price": 36.45,
+        "amount": 291.6
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

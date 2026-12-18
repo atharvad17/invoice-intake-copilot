@@ -1,0 +1,67 @@
+{
+  "doc_id": "doc_022",
+  "source_file": "invoices/doc_022.pdf",
+  "format": "pdf",
+  "difficulty": "clean",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Apex Pallet & Packaging",
+    "invoice_number": "AP-21253",
+    "invoice_date": "2025-04-18",
+    "due_date": "2025-06-02",
+    "payment_terms": "Net 45",
+    "currency": "USD",
+    "subtotal": 3020.41,
+    "tax": 211.43,
+    "total": 3231.84,
+    "line_items": [
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 7,
+        "unit_price": 2.24,
+        "amount": 15.68
+      },
+      {
+        "description": "Pallet wrap roll",
+        "quantity": 5,
+        "unit_price": 10.22,
+        "amount": 51.1
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 9,
+        "unit_price": 17.37,
+        "amount": 156.33
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 10,
+        "unit_price": 12.32,
+        "amount": 123.2
+      },
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 7,
+        "unit_price": 2.7,
+        "amount": 18.9
+      },
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 10,
+        "unit_price": 37.88,
+        "amount": 378.8
+      },
+      {
+        "description": "Forklift battery service",
+        "quantity": 6,
+        "unit_price": 379.4,
+        "amount": 2276.4
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

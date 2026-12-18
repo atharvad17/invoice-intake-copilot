@@ -1,0 +1,49 @@
+{
+  "doc_id": "doc_055",
+  "source_file": "invoices/doc_055.pdf",
+  "format": "pdf",
+  "difficulty": "clean",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Lakeshore Cold Storage",
+    "invoice_number": "LC-61390",
+    "invoice_date": "2025-05-28",
+    "due_date": "2025-07-12",
+    "payment_terms": "Net 45",
+    "currency": "USD",
+    "subtotal": 1901.98,
+    "tax": 0.0,
+    "total": 1901.98,
+    "line_items": [
+      {
+        "description": "Load securing straps",
+        "quantity": 9,
+        "unit_price": 10.18,
+        "amount": 91.62
+      },
+      {
+        "description": "Oil change, tractor",
+        "quantity": 10,
+        "unit_price": 155.82,
+        "amount": 1558.2
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 8,
+        "unit_price": 10.46,
+        "amount": 83.68
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 8,
+        "unit_price": 21.06,
+        "amount": 168.48
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

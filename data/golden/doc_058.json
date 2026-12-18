@@ -1,0 +1,61 @@
+{
+  "doc_id": "doc_058",
+  "source_file": "invoices/doc_058.pdf",
+  "format": "pdf",
+  "difficulty": "clean",
+  "tags": [],
+  "expected": {
+    "vendor_name": "Keystone Truck Repair",
+    "invoice_number": "KT-29558",
+    "invoice_date": "2025-01-01",
+    "due_date": "2025-01-31",
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "subtotal": 6405.25,
+    "tax": 528.43,
+    "total": 6933.68,
+    "line_items": [
+      {
+        "description": "Wooden pallets (bundle of 10)",
+        "quantity": 2,
+        "unit_price": 101.1,
+        "amount": 202.2
+      },
+      {
+        "description": "Forklift battery service",
+        "quantity": 5,
+        "unit_price": 368.53,
+        "amount": 1842.65
+      },
+      {
+        "description": "Pallet wrap roll",
+        "quantity": 10,
+        "unit_price": 9.09,
+        "amount": 90.9
+      },
+      {
+        "description": "Trailer inspection",
+        "quantity": 7,
+        "unit_price": 99.56,
+        "amount": 696.92
+      },
+      {
+        "description": "GPS fleet tracking, monthly",
+        "quantity": 1,
+        "unit_price": 24.08,
+        "amount": 24.08
+      },
+      {
+        "description": "Forklift battery service",
+        "quantity": 10,
+        "unit_price": 354.85,
+        "amount": 3548.5
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}

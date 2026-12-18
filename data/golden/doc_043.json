@@ -1,0 +1,45 @@
+{
+  "doc_id": "doc_043",
+  "source_file": "invoices/doc_043.pdf",
+  "format": "pdf",
+  "difficulty": "edge_case",
+  "tags": [
+    "odd_date_format"
+  ],
+  "expected": {
+    "vendor_name": "BlueLine Carriers LLC",
+    "invoice_number": "BL-83308",
+    "invoice_date": "2025-05-14",
+    "due_date": "2025-06-13",
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "subtotal": 62.62,
+    "tax": 4.38,
+    "total": 67.0,
+    "line_items": [
+      {
+        "description": "Line-haul, per mile",
+        "quantity": 2,
+        "unit_price": 2.72,
+        "amount": 5.44
+      },
+      {
+        "description": "Load securing straps",
+        "quantity": 1,
+        "unit_price": 17.22,
+        "amount": 17.22
+      },
+      {
+        "description": "Cold storage (per pallet/week)",
+        "quantity": 2,
+        "unit_price": 19.98,
+        "amount": 39.96
+      }
+    ]
+  },
+  "verified": true,
+  "review": {
+    "changed_fields": [],
+    "notes": ""
+  }
+}
